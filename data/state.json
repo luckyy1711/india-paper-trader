@@ -1,11 +1,11 @@
 {
-  "cash": 3799.69,
+  "cash": 4318.23,
   "initial_cash": 10000.0,
-  "last_mark_date": "2026-12-02",
-  "last_signal_date": "2026-12-02",
-  "peak_equity": 10269.39,
+  "last_mark_date": "2026-12-03",
+  "last_signal_date": "2026-12-03",
+  "peak_equity": 10286.33,
   "pending_target": {
-    "signal_date": "2026-12-02",
+    "signal_date": "2026-12-03",
     "target_symbols": [
       "ETERNAL",
       "KOTAKBANK",
@@ -15,7 +15,7 @@
   "positions": {
     "ETERNAL": 6,
     "ICICIBANK": 1,
-    "KOTAKBANK": 5
+    "KOTAKBANK": 4
   },
   "risk_locked": false,
   "schema_version": 1
