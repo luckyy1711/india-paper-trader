@@ -1,11 +1,11 @@
 {
   "cash": 4318.23,
   "initial_cash": 10000.0,
-  "last_mark_date": "2026-12-03",
-  "last_signal_date": "2026-12-03",
-  "peak_equity": 10286.33,
+  "last_mark_date": "2026-12-11",
+  "last_signal_date": "2026-12-11",
+  "peak_equity": 10426.83,
   "pending_target": {
-    "signal_date": "2026-12-03",
+    "signal_date": "2026-12-11",
     "target_symbols": [
       "ETERNAL",
       "KOTAKBANK",
