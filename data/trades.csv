@@ -3,3 +3,5 @@ date,signal_date,side,symbol,quantity,price,gross_value,costs,reason,cash_after
 2026-11-09,2026-11-06,BUY,KOTAKBANK,5,482.8324,2414.16,4.83,ranked signal; whole shares only,5381.43
 2026-11-09,2026-11-06,BUY,ICICIBANK,1,1578.577,1578.58,3.16,ranked signal; whole shares only,3799.69
 2026-12-03,2026-12-02,SELL,KOTAKBANK,1,519.5799,519.58,1.04,trim to maximum position size,4318.23
+2026-12-16,2026-12-15,SELL,ICICIBANK,1,1652.9454,1652.95,3.31,target exit or risk lock,5967.87
+2026-12-16,2026-12-15,BUY,TECHM,2,956.1552,1912.31,3.82,ranked signal; whole shares only,4051.73
