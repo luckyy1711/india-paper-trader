@@ -7,3 +7,5 @@ date,signal_date,side,symbol,quantity,price,gross_value,costs,reason,cash_after
 2026-12-16,2026-12-15,BUY,TECHM,2,956.1552,1912.31,3.82,ranked signal; whole shares only,4051.73
 2026-12-18,2026-12-17,SELL,TECHM,2,939.06,1878.12,3.76,target exit or risk lock,5926.09
 2026-12-18,2026-12-17,BUY,ICICIBANK,1,1661.1595,1661.16,3.32,ranked signal; whole shares only,4261.61
+2026-12-21,2026-12-18,SELL,ICICIBANK,1,1639.4589,1639.46,3.28,target exit or risk lock,5897.79
+2026-12-21,2026-12-18,BUY,TECHM,2,956.906,1913.81,3.83,ranked signal; whole shares only,3980.15
